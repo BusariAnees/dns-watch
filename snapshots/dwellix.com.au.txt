@@ -27,8 +27,8 @@ dwellix.com.au. IN TXT "v=spf1 a mx include:spf.email-hosting.net.au ~all"
 
 [www.dwellix.com.au]
 www.dwellix.com.au. IN CNAME f3c220ea7ee3587e.vercel-dns-017.com.
-f3c220ea7ee3587e.vercel-dns-017.com. IN A 216.150.1.1
-f3c220ea7ee3587e.vercel-dns-017.com. IN A 216.150.16.1
+f3c220ea7ee3587e.vercel-dns-017.com. IN A 216.150.1.193
+f3c220ea7ee3587e.vercel-dns-017.com. IN A 216.150.16.193
 www.dwellix.com.au. IN CNAME f3c220ea7ee3587e.vercel-dns-017.com.
 www.dwellix.com.au. IN CNAME f3c220ea7ee3587e.vercel-dns-017.com.
 
@@ -48,5 +48,4 @@ Registrant Contact Name: Kristofer Missalidis
 Registrant ID: ABN 11695579723
 Registrant: DWELLIX PTY LTD
 Registrar Name: Synergy Wholesale Accreditations Pty Ltd
-Status Reason: Not Currently Eligible For Renewal
-Status: serverRenewProhibited https://identitydigital.au/whois-status-codes#serverRenewProhibited
+Status: ok https://identitydigital.au/whois-status-codes#ok
